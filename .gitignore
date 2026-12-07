@@ -1,0 +1,17 @@
+# Executables
+strucit_fe
+strucit_be
+
+# Fichiers generes par Flex / Bison
+frontend/structfe.tab.c
+frontend/structfe.tab.h
+frontend/lex.yy.c
+backend/structbe.tab.c
+backend/structbe.tab.h
+backend/lex_be.yy.c
+
+# Resultats de tests
+tests/default/generated/
+
+# Objets
+*.o
